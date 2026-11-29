@@ -1,0 +1,281 @@
+{
+  "format": 1,
+  "serial": 1795915828,
+  "plugins": [
+    {
+      "id": "acid",
+      "version": 2,
+      "name": "Acid",
+      "long_name": "Acid bass line",
+      "kind": "synth",
+      "license": "MIT",
+      "author": "Leo Kuroshita (Hügelton Instruments)",
+      "credits": "Based on Open303 by Robin Schmidt (MIT)",
+      "folder": "acid",
+      "summary": {
+        "en": "A mono bass line with accent and slide",
+        "ja": "アクセントとスライドのあるモノのベースライン"
+      },
+      "devices": [
+        "fm1",
+        "desktop",
+        "zero"
+      ],
+      "tags": [
+        "mono",
+        "bass"
+      ],
+      "fm1": {
+        "file": "kpl/acid-2.kpl",
+        "size": 8872,
+        "sha256": "d5c87270a8def584fd61d10f55980b0ceb5948cb37410d4b1afec32b73c3179b",
+        "flash": 12288,
+        "ram": 216,
+        "cost": 50,
+        "interface": "1.9"
+      },
+      "thumb": {
+        "file": "thumbs/acid-2.png",
+        "size": 35009,
+        "sha256": "323a7dafa3a077c53a736e8f0629ca883e71ea86d8742194d43fb45a6c99eddb"
+      },
+      "preview": {
+        "file": "previews/acid-2.opus",
+        "size": 27520,
+        "sha256": "6f7e9589a989cdb367d2ce44e3cb0a8e7837635a59074159e376280ffc543f5a",
+        "seconds": 4.5
+      },
+      "source": "aa084db68e5fd0cc47eac63f3b26002629605d715af02867105b409e82a398df"
+    },
+    {
+      "id": "kens",
+      "version": 3,
+      "name": "Ensemble",
+      "long_name": "Ensemble strings",
+      "kind": "synth",
+      "license": "MPL-2.0",
+      "author": "Leo Kuroshita (Hügelton Instruments)",
+      "folder": "ensemble",
+      "summary": {
+        "en": "Divide-down strings with a three-tap chorus",
+        "ja": "分周式ストリングスと3タップのコーラス"
+      },
+      "devices": [
+        "fm1",
+        "desktop",
+        "zero"
+      ],
+      "tags": [
+        "strings",
+        "pad",
+        "poly"
+      ],
+      "fm1": {
+        "file": "kpl/ensemble-3.kpl",
+        "size": 9128,
+        "sha256": "fb9158d2c5a6c4e49e35c0422ca4605b1cdebce6d2dbaff64d92f2742d261395",
+        "flash": 12288,
+        "ram": 8,
+        "cost": 15,
+        "interface": "1.9"
+      },
+      "thumb": {
+        "file": "thumbs/ensemble-3.png",
+        "size": 43776,
+        "sha256": "f7867f3396f0d6a3cc23c3982c829b8abb37c3fc8daf2502851ae903ae8a492b"
+      },
+      "preview": {
+        "file": "previews/ensemble-3.opus",
+        "size": 42015,
+        "sha256": "d01ad0bfbecce168d51ce69441657c7072fdcc2255727dbb81f70eba03423893",
+        "seconds": 4.5
+      },
+      "source": "ae917b2d98b162f69be262c2d38bf6dd7a66267573d5c0081641f7c0afcc7d39"
+    },
+    {
+      "id": "epno",
+      "version": 2,
+      "name": "E.Piano",
+      "long_name": "Electric piano",
+      "kind": "synth",
+      "license": "MPL-2.0",
+      "author": "Leo Kuroshita (Hügelton Instruments)",
+      "folder": "epiano",
+      "summary": {
+        "en": "An electric piano: two-operator tines, bark and tremolo",
+        "ja": "エレクトリックピアノ：2オペレーターのタイン、バーク、トレモロ"
+      },
+      "devices": [
+        "fm1",
+        "desktop",
+        "zero"
+      ],
+      "tags": [
+        "keys",
+        "poly"
+      ],
+      "fm1": {
+        "file": "kpl/epiano-2.kpl",
+        "size": 8640,
+        "sha256": "37abb0e78207457b04d12d71575c9475548065a0ebe806daa5508dd898378679",
+        "flash": 12288,
+        "ram": 64,
+        "cost": 20,
+        "interface": "1.9"
+      },
+      "thumb": {
+        "file": "thumbs/epiano-2.png",
+        "size": 29771,
+        "sha256": "2d79d93c0aa6545cd754ae61dda29c3f15b3aea063c9d645007790ca3dec84f8"
+      },
+      "preview": {
+        "file": "previews/epiano-2.opus",
+        "size": 34788,
+        "sha256": "1f0e80710453081070c4e4691bcfc6790c7580c12b4af301654e7ea3193dda68",
+        "seconds": 4.5
+      },
+      "source": "725d328704606c69f2b1ebd119a05a9c391cca40626fc0e130b84cc6a516f2e8"
+    },
+    {
+      "id": "macr",
+      "version": 3,
+      "name": "Macro",
+      "long_name": "Macro oscillator",
+      "kind": "synth",
+      "license": "MIT",
+      "author": "Leo Kuroshita (Hügelton Instruments)",
+      "credits": "After Mutable Instruments Plaits by Emilie Gillet (MIT)",
+      "folder": "macro",
+      "summary": {
+        "en": "Eight synthesis models in one voice, after Plaits",
+        "ja": "8つの合成モデルを1つの声で。Plaits に倣って"
+      },
+      "devices": [
+        "fm1",
+        "desktop",
+        "zero"
+      ],
+      "tags": [
+        "macro",
+        "poly",
+        "percussion"
+      ],
+      "fm1": {
+        "file": "kpl/macro-3.kpl",
+        "size": 77324,
+        "sha256": "5a0035e156ad34b3434bcfd2ab6b8f7174413b3ac921c38f5b37b9d729d385bf",
+        "flash": 77824,
+        "ram": 68,
+        "cost": 20,
+        "interface": "1.9",
+        "note": {
+          "en": "Wave plays 4 voices, Harm 5 (each costs about twice a Retro voice)",
+          "ja": "Wave は 4 声、Harm は 5 声（どちらも Retro の声の約 2 倍の重さ）"
+        }
+      },
+      "thumb": {
+        "file": "thumbs/macro-3.png",
+        "size": 29063,
+        "sha256": "72268f54bb4949e0268375383e50e4ced39b337ba27cf5b76bd6c1a68589fd93"
+      },
+      "preview": {
+        "file": "previews/macro-3.opus",
+        "size": 47538,
+        "sha256": "b4a4cc337ecf0d5cc80903842ec4099a82391fcb30c056cc87a0322d1203aad6",
+        "seconds": 4.5
+      },
+      "source": "43ee896f63522b1e1f5a1dd789b1b9cf9226701bb61912a0324111d5a9d7f1ca"
+    },
+    {
+      "id": "mini",
+      "version": 3,
+      "name": "Mini",
+      "long_name": "Mini three-oscillator synth",
+      "kind": "synth",
+      "license": "GPL-3.0-or-later",
+      "author": "Leo Kuroshita (Hügelton Instruments)",
+      "credits": "Based on CA-72 by Idle Foundry (GPL-3.0-or-later)",
+      "folder": "mini",
+      "summary": {
+        "en": "A three-oscillator mono synth of the early 1970s, drawn as its panel",
+        "ja": "1970年代初めの3オシレーター・モノシンセ。パネルの姿で"
+      },
+      "devices": [
+        "fm1",
+        "desktop",
+        "zero"
+      ],
+      "tags": [
+        "mono",
+        "bass",
+        "lead"
+      ],
+      "fm1": {
+        "file": "kpl/mini-3.kpl",
+        "size": 33920,
+        "sha256": "737dfcaeb1884f1a0b5a8c9444edabc240ce677ebe77a3f3945d03e7d6e3587e",
+        "flash": 36864,
+        "ram": 8,
+        "cost": 7,
+        "interface": "1.9"
+      },
+      "thumb": {
+        "file": "thumbs/mini-3.png",
+        "size": 49182,
+        "sha256": "5a3ca1beceaff6ebe6c097e6e08df3252299688deeec355208a48792fb3e9faf"
+      },
+      "preview": {
+        "file": "previews/mini-3.opus",
+        "size": 61539,
+        "sha256": "02cf88b89cc94c4e7010820bec84058472dfc56dfef1cb8104ded2476e3d990c",
+        "seconds": 4.5
+      },
+      "source": "f7221d53d8e1d12716123520721c89b454af0467f261aeffd0f9ecb915107eea"
+    },
+    {
+      "id": "kvec",
+      "version": 3,
+      "name": "Vector",
+      "long_name": "Vector wavetables",
+      "kind": "synth",
+      "license": "MPL-2.0",
+      "author": "Leo Kuroshita (Hügelton Instruments)",
+      "folder": "vector",
+      "summary": {
+        "en": "Four wavetables at the corners of a square, mixed by X and Y",
+        "ja": "四隅の4つのウェーブテーブルをXとYで混ぜる"
+      },
+      "devices": [
+        "fm1",
+        "desktop",
+        "zero"
+      ],
+      "tags": [
+        "wavetable",
+        "pad",
+        "poly"
+      ],
+      "fm1": {
+        "file": "kpl/vector-3.kpl",
+        "size": 12732,
+        "sha256": "bbb900fa52cebe46a039967019963002634f797fe270da374f3e74ba72138245",
+        "flash": 16384,
+        "ram": 8,
+        "cost": 8,
+        "interface": "1.9"
+      },
+      "thumb": {
+        "file": "thumbs/vector-3.png",
+        "size": 38733,
+        "sha256": "8bb3929ed1fa62381429c32db39a798c80a754ae441ed7dbab883d9a24774d60"
+      },
+      "preview": {
+        "file": "previews/vector-3.opus",
+        "size": 31661,
+        "sha256": "6f24de3f9ed957149ecece49cede1356fb929b8202073bf974c8bc0c3aadd7a4",
+        "seconds": 4.5
+      },
+      "source": "c7557f668447db0867da67032694a6b92c41d4a1390389a68b4e0ddc600c1da4"
+    }
+  ]
+}

@@ -66,5 +66,5 @@ its size and SHA-256 into `index.json`, signed (ECDSA P-256, base64 DER in `inde
   stops: raise the version. Older versions stay listed.
 - **The key never comes here.** Pass it by path (`--key` or `FUNE_CATALOG_KEY`); Fune's web app holds only its public half.
   For testing, a key of your own and `--dev-key-file` (Fune's web app trusts that file only when served from localhost).
-- `catalog/` is not committed until the catalog is first published (`.gitignore`).
+- `catalog/` is committed: it is what the web app reads (raw.githubusercontent.com), signed with the real key.
 - Tests: `python3 tools/catalog_test.py --fune /path/to/Fune`.
